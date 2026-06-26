@@ -1,0 +1,41 @@
+
+   
+
+Les rotations peuvent généralement être effectuées : 
+
+* suivant l'axe des x; 
+
+* suivant l'axe des y; 
+
+* suivant l'axe des z; 
+
+* suivant d'autres axes. 
+
+En outre, une rotation peut être définie sur deux axes ou trois axes ou plus. 
+
+Quelques fois, quand nous utilisons Three.js, nous pouvons modifier le code de certains composants
+affichés en 3D (3 dimensions) pour conserver des sens de rotations qui nous intéressent et changer
+les vitesses de rotation. 
+
+Dans l'extrait de code ci-dessous, pour le composant dodecahedron, nous avons conservé uniquement 
+le sens de rotation suivant l'axe des "y" et commenté les autres cas (cas suivant x et cas suivant y). 
+
+Here is the code : 
+  	cube.rotation.x += 0.001; // The number "0.001" here corresponds to the speed of the rotation.
+        torus.rotation.x += 0.004; // The number "0.004" here corresponds to the speed of the rotation.
+        // dodecahedron.rotation.x += 0.003; // The number "0.0003" here corresponds to the speed of the rotation.
+        light.rotation.x += 0.02;      
+    
+        cube.rotation.y += 0.008; // The number "0.008" here corresponds to the speed of the rotation.
+        torus.rotation.y += 0.002; // The number "0.002" here corresponds to the speed of the rotation.
+        dodecahedron.rotation.y += 0.01; // The number "0.01" here corresponds to the speed of the rotation.
+        light.rotation.y += 0.004;        
+        
+        cube.rotation.z += 0.004; // The number "0.004" here corresponds to the speed of the rotation.
+        torus.rotation.z += 0.008; // The number "0.008" here corresponds to the speed of the rotation.
+      // dodecahedron.rotation.z += 0.009; // The number "0.009" here corresponds to the speed of the rotation.
+        light.rotation.z += 0.01;   
+         
+Dans ce extrait, les composants principaux sont : cube, torus, et dodecahedron. 
+
+  
